@@ -7,5 +7,9 @@ columns:
       fieldSpec: .spec.instanceName
     - header: INSTANCE_ID
       fieldSpec: .status.instanceID
+    - header: SPEC_VERSION
+      fieldSpec: .spec.parameters.productVersion.id
+    - header: CURRENT_VERSION
+      fieldSpec: .status.params.currentProductVersion.id
     - header: AGE
       fieldSpec: .metadata.creationTimestamp

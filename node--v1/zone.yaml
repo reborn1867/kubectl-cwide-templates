@@ -1,0 +1,13 @@
+columns:
+    - header: NAME
+      fieldSpec: $_defaultPrinterField
+    - header: STATUS
+      fieldSpec: $_defaultPrinterField
+    - header: ZONE
+      fieldSpec: .metadata.labels['topology\.kubernetes\.io/zone']
+    - header: REGION
+      fieldSpec: .metadata.labels['topology\.kubernetes\.io/region']
+    - header: INSTANCE-TYPE
+      fieldSpec: .metadata.labels['node\.kubernetes\.io/instance-type']
+    - header: INTERNAL-IP
+      fieldSpec: .status.addresses[?(@.type=='InternalIP')].address

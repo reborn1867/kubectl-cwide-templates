@@ -1,0 +1,2 @@
+NAME           MODE                          CPU                                                           MEM                                                              PROVIDED                                                       AGE
+.metadata.name .spec.updatePolicy.updateMode .status.recommendation.containerRecommendations[0].target.cpu .status.recommendation.containerRecommendations[0].target.memory .status.conditions[?(@.type=='RecommendationProvided')].status .metadata.creationTimestamp

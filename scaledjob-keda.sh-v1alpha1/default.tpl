@@ -1,0 +1,2 @@
+NAME           MIN                   MAX                   READY                                         ACTIVE                                         PAUSED                                         TRIGGERS              AUTHENTICATIONS              AGE
+.metadata.name .spec.minReplicaCount .spec.maxReplicaCount .status.conditions[?(@.type=="Ready")].status .status.conditions[?(@.type=="Active")].status .status.conditions[?(@.type=="Paused")].status .status.triggersTypes .status.authenticationsTypes .metadata.creationTimestamp

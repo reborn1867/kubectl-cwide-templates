@@ -1,0 +1,2 @@
+NAME                  DESIRED               CURRENT               READY                 UP-TO-DATE            AVAILABLE             NODE_SELECTOR         AGE                   CONTAINERS            IMAGES                SELECTOR
+$_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField

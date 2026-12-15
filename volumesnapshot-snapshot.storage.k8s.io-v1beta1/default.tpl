@@ -1,0 +1,2 @@
+NAME           READYTOUSE         SOURCEPVC                              SOURCESNAPSHOTCONTENT                  RESTORESIZE         SNAPSHOTCLASS                 SNAPSHOTCONTENT                        CREATIONTIME         AGE
+.metadata.name .status.readyToUse .spec.source.persistentVolumeClaimName .spec.source.volumeSnapshotContentName .status.restoreSize .spec.volumeSnapshotClassName .status.boundVolumeSnapshotContentName .status.creationTime .metadata.creationTimestamp
