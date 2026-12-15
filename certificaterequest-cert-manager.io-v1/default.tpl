@@ -1,0 +1,2 @@
+NAME           APPROVED                                         DENIED                                         READY                                         ISSUER               REQUESTOR      STATUS                                         AGE
+.metadata.name .status.conditions[?(@.type=="Approved")].status .status.conditions[?(@.type=="Denied")].status .status.conditions[?(@.type=="Ready")].status .spec.issuerRef.name .spec.username .status.conditions[?(@.type=="Ready")].message .metadata.creationTimestamp

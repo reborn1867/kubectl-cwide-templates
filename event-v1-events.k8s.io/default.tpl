@@ -1,0 +1,2 @@
+LAST_SEEN             TYPE                  REASON                OBJECT                SUBOBJECT             SOURCE                MESSAGE               FIRST_SEEN            COUNT                 NAME
+$_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField $_defaultPrinterField

@@ -11,6 +11,8 @@ columns:
       fieldSpec: $_defaultPrinterField
     - header: IP
       fieldSpec: $_defaultPrinterField
+    - header: IPV6
+      template: '{{- $v6 := "" -}}{{- range .status.podIPs -}}{{- if contains ":" .ip -}}{{- $v6 = .ip -}}{{- end -}}{{- end -}}{{- if $v6 -}}{{- $v6 -}}{{- else -}}<none>{{- end -}}'
     - header: NODE
       fieldSpec: $_defaultPrinterField
     - header: NOMINATED_NODE

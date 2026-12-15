@@ -1,0 +1,2 @@
+NAME           CHART       VERSION       SOURCE               KIND                 SOURCE                      NAME                                          AGE                                            READY STATUS
+.metadata.name .spec.chart .spec.version .spec.sourceRef.kind .spec.sourceRef.name .metadata.creationTimestamp .status.conditions[?(@.type=="Ready")].status .status.conditions[?(@.type=="Ready")].message 

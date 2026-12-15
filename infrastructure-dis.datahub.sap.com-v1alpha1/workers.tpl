@@ -1,0 +1,2 @@
+NAME           AGE                         DEFAULT                                DYNAMIC                                DYNAMIC-F                                STATIC 
+.metadata.name .metadata.creationTimestamp {{ index .status "workers" "default" | default dict | toYaml  }} {{ index .status "workers" "dynamic-f" | default dict  | toYaml }} {{ index .status "workers" "dynamic-f" | default dict  | toYaml }} {{ index .status "workers" "static" | default dict | toYaml }} 

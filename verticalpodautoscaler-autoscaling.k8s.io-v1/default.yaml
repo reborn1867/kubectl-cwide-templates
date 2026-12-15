@@ -11,7 +11,3 @@ columns:
       fieldSpec: .status.conditions[?(@.type=='RecommendationProvided')].status
     - header: AGE
       fieldSpec: .metadata.creationTimestamp
-    - header: MINREPLICAS
-      fieldSpec: .spec.updatePolicy.minReplicas
-    - header: OOMSECONDS
-      fieldSpec: .spec.updatePolicy.evictAfterOOMSeconds
