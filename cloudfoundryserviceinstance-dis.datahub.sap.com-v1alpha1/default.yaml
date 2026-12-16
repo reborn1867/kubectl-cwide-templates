@@ -3,3 +3,5 @@ columns:
       fieldSpec: .metadata.name
     - header: STATE
       fieldSpec: .status.state
+    - header: ERROR
+      template: '{{ safeIndex . "status" "lastFailure" "message" }}'

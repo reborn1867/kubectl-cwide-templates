@@ -21,3 +21,7 @@ columns:
     fieldSpec: .metadata.annotations.cluster\.dis\.datahub\.sap\.com/user-comment
   - header: IP_FAMILIES
     fieldSpec: .spec.ipFamilies
+  - header: ERROR
+    template: '{{ if ne (safeIndex . "status" "lastStageDetails" "name") "ready" }}{{ safeIndex . "status" "lastStageDetails" "message" }}{{ end }}'
+  - header: TOLERATED-STAGES
+    template: '{{ safeIndex . "metadata" "annotations" "dis.datahub.sap.com/tolerated-stages" }}'

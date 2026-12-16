@@ -9,3 +9,5 @@ columns:
       fieldSpec: .status.releaseStatus.updatedAt
     - header: REVISION
       fieldSpec: .status.releaseStatus.revision
+    - header: ERROR
+      template: '{{ safeIndex . "status" "lastFailure" "message" }}'

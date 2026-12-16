@@ -13,3 +13,5 @@ columns:
       fieldSpec: .status.params.currentProductVersion.id
     - header: AGE
       fieldSpec: .metadata.creationTimestamp
+    - header: ERROR
+      template: '{{ safeIndex . "status" "lastFailure" "message" }}'

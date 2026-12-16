@@ -1,2 +1,2 @@
-NAME           STATE
-.metadata.name .status.state
+NAME           STATE         ERROR
+.metadata.name .status.state {{ safeIndex . "status" "lastFailure" "message" }}

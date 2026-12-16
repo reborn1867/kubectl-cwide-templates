@@ -7,3 +7,5 @@ columns:
       fieldSpec: .status.version
     - header: STATE
       fieldSpec: .status.state
+    - header: ERROR
+      template: '{{ safeIndex . "status" "lastFailure" "message" }}'

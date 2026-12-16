@@ -1,2 +1,2 @@
-NAME           K8S                       SHOOT           PROVIDER           REGION            AGE                         STATE         SHOOT_STATE                       SHOOT_PROGRESS
-.metadata.name .status.kubernetesVersion .spec.shootName .spec.providerType .spec.cloudRegion .metadata.creationTimestamp .status.state .status.shootLastOperation.state  {{ progressBar .status.shootLastOperation.progress 100 }}
+NAME           K8S                       SHOOT           PROVIDER           REGION            AGE                         STATE         SHOOT_STATE                       SHOOT_PROGRESS                                            ERROR
+.metadata.name .status.kubernetesVersion .spec.shootName .spec.providerType .spec.cloudRegion .metadata.creationTimestamp .status.state .status.shootLastOperation.state  {{ progressBar .status.shootLastOperation.progress 100 }} {{ safeIndex . "status" "lastFailure" "message" }}

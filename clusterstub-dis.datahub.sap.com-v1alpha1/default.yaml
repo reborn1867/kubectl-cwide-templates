@@ -15,3 +15,12 @@ columns:
       fieldSpec: .metadata.creationTimestamp
     - header: COMMENT
       fieldSpec: .metadata.annotations.cluster\.dis\.datahub\.sap\.com/user-comment
+    - header: ERROR
+      template: >-
+        {{- $messages := list -}}
+        {{- range (safeIndex . "status" "conditions" | default list) -}}
+          {{- if eq .status "False" -}}
+            {{- with .message -}}{{- $messages = append $messages . -}}{{- end -}}
+          {{- end -}}
+        {{- end -}}
+        {{- join "; " $messages -}}

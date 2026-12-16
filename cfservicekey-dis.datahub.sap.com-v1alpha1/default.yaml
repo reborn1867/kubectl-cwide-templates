@@ -9,3 +9,5 @@ columns:
       fieldSpec: .status.instanceID
     - header: AGE
       fieldSpec: .metadata.creationTimestamp
+    - header: ERROR
+      template: '{{ safeIndex . "status" "lastFailure" "message" }}'
